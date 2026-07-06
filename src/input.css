@@ -1,0 +1,7 @@
+/* @import url("https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap"); */
+@import url("https://fonts.googleapis.com/css2?family=Rammetto+One&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-heading: "Rammetto One", sans-serif;
+}
